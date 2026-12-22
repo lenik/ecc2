@@ -1,0 +1,201 @@
+# Italian translations for ecc2.
+# Copyright (C) 2026 Lenik <ecc2@bodz.net>
+# This file is distributed under the same license as the ecc2 package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ecc2 0.1.0\n"
+"Report-Msgid-Bugs-To: ecc2@bodz.net\n"
+"POT-Creation-Date: 2026-12-22 19:30+0800\n"
+"PO-Revision-Date: 2026-12-22 19:30+0800\n"
+"Last-Translator: Lenik <ecc2@bodz.net>\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "Copyright (C) %d %s\n"
+
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "Licenza AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "Questo è software libero: sei libero di modificarlo e ridistribuirlo.\n"
+
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "Questo progetto si oppone allo sfruttamento e all'egemonia dell'IA.\n"
+
+msgid ""
+"This project rejects mindless MIT-style licensing and politically naive BSD-"
+"style licensing.\n"
+msgstr ""
+"Questo progetto rifiuta le licenze in stile MIT sconsiderate e le licenze in "
+"stile BSD politicamente ingenue.\n"
+
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "Non c'è ALCUNA GARANZIA, nella misura consentita dalla legge.\n"
+
+msgid ""
+"Usage: ecc2 <COMMAND> [OPTIONS] <FILE>...\n"
+"Sector-aligned byte-interleaved BCH forward error correction tool.\n"
+msgstr ""
+"Uso: ecc2 <COMANDO> [OPZIONI] <FILE>...\n"
+"Strumento di correzione errori BCH interleaved a byte, allineato ai settori.\n"
+
+msgid "Commands:\n"
+msgstr "Comandi:\n"
+
+msgid "Create a <FILE>.ecc2 parity file\n"
+msgstr "Crea un file di parità <FILE>.ecc2\n"
+
+msgid "Verify file integrity against a .ecc2 file\n"
+msgstr "Verifica l'integrità del file usando un file .ecc2\n"
+
+msgid "Repair corrupted blocks using a .ecc2 file\n"
+msgstr "Ripara i blocchi danneggiati usando un file .ecc2\n"
+
+msgid "Display metadata from a .ecc2 file\n"
+msgstr "Mostra i metadati di un file .ecc2\n"
+
+msgid "Create options:\n"
+msgstr "Opzioni di creazione:\n"
+
+msgid "Logical block size (multiple of 4096, k/m; default: 64k)\n"
+msgstr "Dimensione blocco logico (multiplo di 4096, k/m; predefinito: 64k)\n"
+
+msgid "Correctable bits per logical block (default: 64)\n"
+msgstr "Bit correggibili per blocco logico (predefinito: 64)\n"
+
+msgid "Custom output .ecc2 path (default: <FILE>.ecc2)\n"
+msgstr "Percorso di output .ecc2 personalizzato (predefinito: <FILE>.ecc2)\n"
+
+msgid "Repair options:\n"
+msgstr "Opzioni di riparazione:\n"
+
+msgid "Repair file in place without creating a .bak backup\n"
+msgstr "Ripara il file sul posto senza creare una copia .bak\n"
+
+msgid "Overwrite an existing .bak backup file\n"
+msgstr "Sovrascrivi un file di backup .bak esistente\n"
+
+msgid "Common options:\n"
+msgstr "Opzioni comuni:\n"
+
+msgid "Worker threads (0 = auto-detect all CPU cores)\n"
+msgstr "Thread di lavoro (0 = rileva automaticamente tutti i core CPU)\n"
+
+msgid "Repeat for more verbose logging\n"
+msgstr "Ripeti per registri più dettagliati\n"
+
+msgid "Suppress non-error output\n"
+msgstr "Sopprimi l'output non di errore\n"
+
+msgid "Display this help and exit\n"
+msgstr "Mostra questo aiuto ed esci\n"
+
+msgid "Output version information and exit\n"
+msgstr "Mostra le informazioni di versione ed esci\n"
+
+msgid ""
+"Exit status:\n"
+"  0  Success / file intact / repair complete\n"
+"  1  Error (invalid arguments, I/O error, corrupt .ecc2, size mismatch)\n"
+"  2  Verify found corrupted blocks (all repairable)\n"
+"  3  Unrepairable corrupted blocks detected\n"
+msgstr ""
+"Codice di uscita:\n"
+"  0  Successo / file integro / riparazione completata\n"
+"  1  Errore (argomenti non validi, errore I/O, .ecc2 corrotto, dimensione diversa)\n"
+"  2  La verifica ha trovato blocchi corrotti (tutti riparabili)\n"
+"  3  Rilevati blocchi corrotti irreparabili\n"
+
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "Segnala bug a: <%s>\n"
+
+#, c-format
+msgid "%s: invalid block size: '%s'\n"
+msgstr "%s: dimensione blocco non valida: '%s'\n"
+
+#, c-format
+msgid "%s: invalid bit count: '%s'\n"
+msgstr "%s: numero di bit non valido: '%s'\n"
+
+#, c-format
+msgid "%s: invalid thread count: '%s'\n"
+msgstr "%s: numero di thread non valido: '%s'\n"
+
+#, c-format
+msgid "%s: create expects exactly one input file\n"
+msgstr "%s: create richiede esattamente un file di input\n"
+
+#, c-format
+msgid ""
+"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
+"(%.3f%%)"
+msgstr ""
+"Creato %s: %llu blocch%s (%s ciascuno, %u bit/blocco), input %s, parità %s "
+"(%.3f%%)"
+
+#, c-format
+msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s: verify richiede <FILE.ecc2> [FILE_DESTINAZIONE]\n"
+
+#, c-format
+msgid "OK: %s (%llu/%llu blocks intact)"
+msgstr "OK: %s (%llu/%llu blocchi integri)"
+
+#, c-format
+msgid ""
+"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
+"recoverable; run 'ecc2 repair')"
+msgstr ""
+"DANNEGGIATO (riparabile): %s — %llu/%llu blocchi danneggiati (%llu bit%s di "
+"dati recuperabili; esegui 'ecc2 repair')"
+
+#, c-format
+msgid ""
+"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
+"%llu unrepairable)"
+msgstr ""
+"DANNEGGIATO (IRREPARABILE): %s — %llu/%llu blocchi danneggiati (%llu "
+"riparabili, %llu irreparabili)"
+
+#, c-format
+msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s: repair richiede <FILE.ecc2> [FILE_DESTINAZIONE]\n"
+
+#, c-format
+msgid "OK: %s is already intact (%llu/%llu blocks), no repair needed"
+msgstr "OK: %s è già integro (%llu/%llu blocchi), nessuna riparazione necessaria"
+
+#, c-format
+msgid "REPAIRED (in-place): %s — %llu block%s fixed (%llu data bit%s)"
+msgstr "RIPARATO (sul posto): %s — %llu blocch%s corretti (%llu bit%s di dati)"
+
+#, c-format
+msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)"
+msgstr ""
+"RIPARATO: %s — %llu blocch%s corretti (%llu bit%s di dati; backup salvato in %s)"
+
+#, c-format
+msgid ""
+"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgstr ""
+"RIPARAZIONE PARZIALE (sul posto): %s — %llu blocch%s riparati, %llu irreparabili"
+
+#, c-format
+msgid "FAILED: %s — %llu block%s unrepairable (original file left untouched)"
+msgstr ""
+"FALLITO: %s — %llu blocch%s irreparabili (file originale non modificato)"
+
+#, c-format
+msgid "%s: info expects exactly one .ecc2 file\n"
+msgstr "%s: info richiede esattamente un file .ecc2\n"
+
+#, c-format
+msgid "%s: unknown command '%s'\n"
+msgstr "%s: comando sconosciuto '%s'\n"

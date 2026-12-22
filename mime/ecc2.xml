@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-ecc2">
+    <comment>ECC2 BCH forward error correction data</comment>
+    <comment xml:lang="zh_CN">ECC2 BCH 前向纠错校验文件</comment>
+    <magic priority="60">
+      <match type="string" offset="0" value="ECC2\r\n\x1a\n"/>
+    </magic>
+    <glob pattern="*.ecc2"/>
+  </mime-type>
+</mime-info>

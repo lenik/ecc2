@@ -2,7 +2,7 @@ Source: ecc2
 Section: utils
 Priority: optional
 Maintainer: Lenik <ecc2@bodz.net>
-Build-Depends: debhelper-compat (= 13), meson, ninja-build, pkgconf, libbas-c-dev, asciidoctor
+Build-Depends: debhelper-compat (= 13), meson, ninja-build, pkgconf, libbas-c-dev, asciidoctor, gettext
 Standards-Version: 4.6.0
 Homepage: https://github.com/lenik/ecc2
 Rules-Requires-Root: no

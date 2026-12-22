@@ -45,31 +45,40 @@ static void print_usage(FILE *out) {
           out);
     fputs("\n", out);
     fputs(_("Commands:\n"), out);
-    fputs(_("  create, c   Create a <FILE>.ecc2 parity file\n"), out);
-    fputs(_("  verify, v   Verify file integrity against a .ecc2 file\n"), out);
-    fputs(_("  repair, r   Repair corrupted blocks using a .ecc2 file\n"), out);
-    fputs(_("  info,   i   Display metadata from a .ecc2 file\n"), out);
+    fputs("  create, c   ", out);
+    fputs(_("Create a <FILE>.ecc2 parity file\n"), out);
+    fputs("  verify, v   ", out);
+    fputs(_("Verify file integrity against a .ecc2 file\n"), out);
+    fputs("  repair, r   ", out);
+    fputs(_("Repair corrupted blocks using a .ecc2 file\n"), out);
+    fputs("  info,   i   ", out);
+    fputs(_("Display metadata from a .ecc2 file\n"), out);
     fputs("\n", out);
     fputs(_("Create options:\n"), out);
-    fputs(_("  -s, --block-size <BYTES>  Logical block size (multiple of 4096, supports k/m;\n"
-            "                            default: 65536 / 64k)\n"),
-          out);
-    fputs(_("  -c, --bit-count <BITS>    Correctable bits per logical block (multiple of\n"
-            "                            block-size / 4096; default: 64)\n"),
-          out);
-    fputs(_("  -o, --output <FILE>       Custom output .ecc2 path (default: <FILE>.ecc2)\n"), out);
+    fputs("  -s, --block-size <BYTES>  ", out);
+    fputs(_("Logical block size (multiple of 4096, k/m; default: 64k)\n"), out);
+    fputs("  -c, --bit-count <BITS>    ", out);
+    fputs(_("Correctable bits per logical block (default: 64)\n"), out);
+    fputs("  -o, --output <FILE>       ", out);
+    fputs(_("Custom output .ecc2 path (default: <FILE>.ecc2)\n"), out);
     fputs("\n", out);
     fputs(_("Repair options:\n"), out);
-    fputs(_("  -i, --inplace             Repair file in place without creating a .bak backup\n"),
-          out);
-    fputs(_("  -f, --force               Overwrite an existing .bak backup file\n"), out);
+    fputs("  -i, --inplace             ", out);
+    fputs(_("Repair file in place without creating a .bak backup\n"), out);
+    fputs("  -f, --force               ", out);
+    fputs(_("Overwrite an existing .bak backup file\n"), out);
     fputs("\n", out);
     fputs(_("Common options:\n"), out);
-    fputs(_("  -t, --threads <N>         Worker threads (0 = auto-detect all CPU cores)\n"), out);
-    fputs(_("  -v, --verbose             Repeat for more verbose logging\n"), out);
-    fputs(_("  -q, --quiet               Suppress non-error output\n"), out);
-    fputs(_("  -h, --help                Display this help and exit\n"), out);
-    fputs(_("      --version             Output version information and exit\n"), out);
+    fputs("  -t, --threads <N>         ", out);
+    fputs(_("Worker threads (0 = auto-detect all CPU cores)\n"), out);
+    fputs("  -v, --verbose             ", out);
+    fputs(_("Repeat for more verbose logging\n"), out);
+    fputs("  -q, --quiet               ", out);
+    fputs(_("Suppress non-error output\n"), out);
+    fputs("  -h, --help                ", out);
+    fputs(_("Display this help and exit\n"), out);
+    fputs("      --version             ", out);
+    fputs(_("Output version information and exit\n"), out);
     fputs("\n", out);
     fputs(_("Exit status:\n"
             "  0  Success / file intact / repair complete\n"

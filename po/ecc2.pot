@@ -1,0 +1,230 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the ecc2 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ecc2 0.1.0\n"
+"Report-Msgid-Bugs-To: ecc2@bodz.net\n"
+"POT-Creation-Date: 2026-12-22 19:30+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/ecc2.c:32
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr ""
+
+#: src/ecc2.c:33
+msgid ""
+"License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr ""
+
+#: src/ecc2.c:34
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr ""
+
+#: src/ecc2.c:35
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr ""
+
+#: src/ecc2.c:36
+msgid ""
+"This project rejects mindless MIT-style licensing and politically naive BSD-"
+"style licensing.\n"
+msgstr ""
+
+#: src/ecc2.c:39
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+
+#: src/ecc2.c:43
+msgid ""
+"Usage: ecc2 <COMMAND> [OPTIONS] <FILE>...\n"
+"Sector-aligned byte-interleaved BCH forward error correction tool.\n"
+msgstr ""
+
+#: src/ecc2.c:47
+msgid "Commands:\n"
+msgstr ""
+
+#: src/ecc2.c:49
+msgid "Create a <FILE>.ecc2 parity file\n"
+msgstr ""
+
+#: src/ecc2.c:51
+msgid "Verify file integrity against a .ecc2 file\n"
+msgstr ""
+
+#: src/ecc2.c:53
+msgid "Repair corrupted blocks using a .ecc2 file\n"
+msgstr ""
+
+#: src/ecc2.c:55
+msgid "Display metadata from a .ecc2 file\n"
+msgstr ""
+
+#: src/ecc2.c:57
+msgid "Create options:\n"
+msgstr ""
+
+#: src/ecc2.c:59
+msgid "Logical block size (multiple of 4096, k/m; default: 64k)\n"
+msgstr ""
+
+#: src/ecc2.c:61
+msgid "Correctable bits per logical block (default: 64)\n"
+msgstr ""
+
+#: src/ecc2.c:63
+msgid "Custom output .ecc2 path (default: <FILE>.ecc2)\n"
+msgstr ""
+
+#: src/ecc2.c:65
+msgid "Repair options:\n"
+msgstr ""
+
+#: src/ecc2.c:67
+msgid "Repair file in place without creating a .bak backup\n"
+msgstr ""
+
+#: src/ecc2.c:69
+msgid "Overwrite an existing .bak backup file\n"
+msgstr ""
+
+#: src/ecc2.c:71
+msgid "Common options:\n"
+msgstr ""
+
+#: src/ecc2.c:73
+msgid "Worker threads (0 = auto-detect all CPU cores)\n"
+msgstr ""
+
+#: src/ecc2.c:75
+msgid "Repeat for more verbose logging\n"
+msgstr ""
+
+#: src/ecc2.c:77
+msgid "Suppress non-error output\n"
+msgstr ""
+
+#: src/ecc2.c:79
+msgid "Display this help and exit\n"
+msgstr ""
+
+#: src/ecc2.c:81
+msgid "Output version information and exit\n"
+msgstr ""
+
+#: src/ecc2.c:83
+msgid ""
+"Exit status:\n"
+"  0  Success / file intact / repair complete\n"
+"  1  Error (invalid arguments, I/O error, corrupt .ecc2, size mismatch)\n"
+"  2  Verify found corrupted blocks (all repairable)\n"
+"  3  Unrepairable corrupted blocks detected\n"
+msgstr ""
+
+#: src/ecc2.c:90
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr ""
+
+#: src/ecc2.c:155
+#, c-format
+msgid "%s: invalid block size: '%s'\n"
+msgstr ""
+
+#: src/ecc2.c:163
+#, c-format
+msgid "%s: invalid bit count: '%s'\n"
+msgstr ""
+
+#: src/ecc2.c:169 src/ecc2.c:259 src/ecc2.c:365
+#, c-format
+msgid "%s: invalid thread count: '%s'\n"
+msgstr ""
+
+#: src/ecc2.c:199
+#, c-format
+msgid "%s: create expects exactly one input file\n"
+msgstr ""
+
+#: src/ecc2.c:224
+#, c-format
+msgid ""
+"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
+"(%.3f%%)"
+msgstr ""
+
+#: src/ecc2.c:284
+#, c-format
+msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr ""
+
+#: src/ecc2.c:313
+#, c-format
+msgid "OK: %s (%llu/%llu blocks intact)"
+msgstr ""
+
+#: src/ecc2.c:318
+#, c-format
+msgid ""
+"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
+"recoverable; run 'ecc2 repair')"
+msgstr ""
+
+#: src/ecc2.c:326
+#, c-format
+msgid ""
+"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
+"%llu unrepairable)"
+msgstr ""
+
+#: src/ecc2.c:396
+#, c-format
+msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr ""
+
+#: src/ecc2.c:428
+#, c-format
+msgid "OK: %s is already intact (%llu/%llu blocks), no repair needed"
+msgstr ""
+
+#: src/ecc2.c:432
+#, c-format
+msgid "REPAIRED (in-place): %s — %llu block%s fixed (%llu data bit%s)"
+msgstr ""
+
+#: src/ecc2.c:437
+#, c-format
+msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)"
+msgstr ""
+
+#: src/ecc2.c:447
+#, c-format
+msgid ""
+"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgstr ""
+
+#: src/ecc2.c:453
+#, c-format
+msgid "FAILED: %s — %llu block%s unrepairable (original file left untouched)"
+msgstr ""
+
+#: src/ecc2.c:502
+#, c-format
+msgid "%s: info expects exactly one .ecc2 file\n"
+msgstr ""
+
+#: src/ecc2.c:610
+#, c-format
+msgid "%s: unknown command '%s'\n"
+msgstr ""

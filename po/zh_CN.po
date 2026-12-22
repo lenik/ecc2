@@ -1,0 +1,190 @@
+# Chinese (Simplified) translations for ecc2.
+# Copyright (C) 2026 Lenik <ecc2@bodz.net>
+# This file is distributed under the same license as the ecc2 package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ecc2 0.1.0\n"
+"Report-Msgid-Bugs-To: ecc2@bodz.net\n"
+"POT-Creation-Date: 2026-12-22 19:30+0800\n"
+"PO-Revision-Date: 2026-12-22 19:30+0800\n"
+"Last-Translator: Lenik <ecc2@bodz.net>\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "版权所有 (C) %d %s\n"
+
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "许可证 AGPL-3.0-or-later：<https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "本程序为自由软件：您可以自由修改和重新分发它。\n"
+
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "本项目反对 AI 剥削与 AI 霸权。\n"
+
+msgid ""
+"This project rejects mindless MIT-style licensing and politically naive BSD-"
+"style licensing.\n"
+msgstr "本项目拒绝盲目的 MIT 式许可与政治上幼稚的 BSD 式许可。\n"
+
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "在法律允许的范围内，本程序不提供任何担保。\n"
+
+msgid ""
+"Usage: ecc2 <COMMAND> [OPTIONS] <FILE>...\n"
+"Sector-aligned byte-interleaved BCH forward error correction tool.\n"
+msgstr ""
+"用法：ecc2 <命令> [选项] <文件>...\n"
+"物理扇区对齐的字节交织 BCH 前向纠错工具。\n"
+
+msgid "Commands:\n"
+msgstr "命令：\n"
+
+msgid "Create a <FILE>.ecc2 parity file\n"
+msgstr "创建 <文件>.ecc2 校验文件\n"
+
+msgid "Verify file integrity against a .ecc2 file\n"
+msgstr "使用 .ecc2 文件校验数据完整性\n"
+
+msgid "Repair corrupted blocks using a .ecc2 file\n"
+msgstr "使用 .ecc2 文件修复损坏的数据块\n"
+
+msgid "Display metadata from a .ecc2 file\n"
+msgstr "显示 .ecc2 文件的元数据信息\n"
+
+msgid "Create options:\n"
+msgstr "创建选项：\n"
+
+msgid "Logical block size (multiple of 4096, k/m; default: 64k)\n"
+msgstr "逻辑块大小（4096 的整数倍，支持 k/m 后缀；默认：64k）\n"
+
+msgid "Correctable bits per logical block (default: 64)\n"
+msgstr "单逻辑块最大可修复位数（默认：64）\n"
+
+msgid "Custom output .ecc2 path (default: <FILE>.ecc2)\n"
+msgstr "自定义输出 .ecc2 文件路径（默认：<文件>.ecc2）\n"
+
+msgid "Repair options:\n"
+msgstr "修复选项：\n"
+
+msgid "Repair file in place without creating a .bak backup\n"
+msgstr "原地修复文件，不生成 .bak 备份\n"
+
+msgid "Overwrite an existing .bak backup file\n"
+msgstr "允许覆盖已存在的 .bak 备份文件\n"
+
+msgid "Common options:\n"
+msgstr "通用选项：\n"
+
+msgid "Worker threads (0 = auto-detect all CPU cores)\n"
+msgstr "并行工作线程数（0 = 自动使用全部 CPU 核心）\n"
+
+msgid "Repeat for more verbose logging\n"
+msgstr "重复指定以输出更详细的日志\n"
+
+msgid "Suppress non-error output\n"
+msgstr "静默模式，仅输出错误信息\n"
+
+msgid "Display this help and exit\n"
+msgstr "显示此帮助信息并退出\n"
+
+msgid "Output version information and exit\n"
+msgstr "输出版本信息并退出\n"
+
+msgid ""
+"Exit status:\n"
+"  0  Success / file intact / repair complete\n"
+"  1  Error (invalid arguments, I/O error, corrupt .ecc2, size mismatch)\n"
+"  2  Verify found corrupted blocks (all repairable)\n"
+"  3  Unrepairable corrupted blocks detected\n"
+msgstr ""
+"退出状态码：\n"
+"  0  成功 / 文件完好 / 修复完成\n"
+"  1  错误（参数无效、I/O 错误、.ecc2 损坏或文件大小不匹配）\n"
+"  2  校验发现损坏块（全部可无损修复）\n"
+"  3  检测到不可修复的损坏块\n"
+
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "报告缺陷至：<%s>\n"
+
+#, c-format
+msgid "%s: invalid block size: '%s'\n"
+msgstr "%s：无效的块大小：'%s'\n"
+
+#, c-format
+msgid "%s: invalid bit count: '%s'\n"
+msgstr "%s：无效的纠错位数：'%s'\n"
+
+#, c-format
+msgid "%s: invalid thread count: '%s'\n"
+msgstr "%s：无效的线程数：'%s'\n"
+
+#, c-format
+msgid "%s: create expects exactly one input file\n"
+msgstr "%s：create 命令仅接受一个输入文件\n"
+
+#, c-format
+msgid ""
+"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
+"(%.3f%%)"
+msgstr "已创建 %s：%llu 个块%s（每块 %s，可纠 %u 位），输入 %s，校验 %s（%.3f%%）"
+
+#, c-format
+msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s：verify 命令需要 <文件.ecc2> [目标文件]\n"
+
+#, c-format
+msgid "OK: %s (%llu/%llu blocks intact)"
+msgstr "完好：%s（%llu/%llu 个块全部完好）"
+
+#, c-format
+msgid ""
+"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
+"recoverable; run 'ecc2 repair')"
+msgstr "已损坏（可修复）：%s — %llu/%llu 个块受损（可恢复 %llu 个数据位%s；请运行 'ecc2 repair'）"
+
+#, c-format
+msgid ""
+"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
+"%llu unrepairable)"
+msgstr "已损坏（不可修复）：%s — %llu/%llu 个块受损（%llu 个可修复，%llu 个不可修复）"
+
+#, c-format
+msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s：repair 命令需要 <文件.ecc2> [目标文件]\n"
+
+#, c-format
+msgid "OK: %s is already intact (%llu/%llu blocks), no repair needed"
+msgstr "完好：%s 已完整无损（%llu/%llu 个块），无需修复"
+
+#, c-format
+msgid "REPAIRED (in-place): %s — %llu block%s fixed (%llu data bit%s)"
+msgstr "已原地修复：%s — 已修复 %llu 个块%s（共 %llu 个数据位%s）"
+
+#, c-format
+msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)"
+msgstr "已修复：%s — 已修复 %llu 个块%s（共 %llu 个数据位%s；受损原文件已备份至 %s）"
+
+#, c-format
+msgid ""
+"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgstr "部分原地修复：%s — 已修复 %llu 个块%s，%llu 个块不可修复"
+
+#, c-format
+msgid "FAILED: %s — %llu block%s unrepairable (original file left untouched)"
+msgstr "修复失败：%s — %llu 个块%s不可修复（原文件未作修改）"
+
+#, c-format
+msgid "%s: info expects exactly one .ecc2 file\n"
+msgstr "%s：info 命令仅接受一个 .ecc2 文件\n"
+
+#, c-format
+msgid "%s: unknown command '%s'\n"
+msgstr "%s：未知命令 '%s'\n"

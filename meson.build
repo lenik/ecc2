@@ -100,6 +100,16 @@ foreach file : bash_files
 endforeach
 
 install_data(
+    'magic/ecc2',
+    install_dir: datadir / 'file' / 'magic',
+)
+
+install_data(
+    'mime/ecc2.xml',
+    install_dir: datadir / 'mime' / 'packages',
+)
+
+install_data(
     [
         'LICENSE',
         'README.md',
@@ -107,6 +117,8 @@ install_data(
     ],
     install_dir: pkgdocdir,
 )
+
+subdir('po')
 
 custom_target(
     'ecc2-man',

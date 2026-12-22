@@ -1,0 +1,193 @@
+# Japanese translations for ecc2.
+# Copyright (C) 2026 Lenik <ecc2@bodz.net>
+# This file is distributed under the same license as the ecc2 package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ecc2 0.1.0\n"
+"Report-Msgid-Bugs-To: ecc2@bodz.net\n"
+"POT-Creation-Date: 2026-12-22 19:30+0800\n"
+"PO-Revision-Date: 2026-12-22 19:30+0800\n"
+"Last-Translator: Lenik <ecc2@bodz.net>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "Copyright (C) %d %s\n"
+
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "ライセンス AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "これはフリーソフトウェアです。自由に変更および再配布できます。\n"
+
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "本プロジェクトは AI による搾取と AI 覇権に反対します。\n"
+
+msgid ""
+"This project rejects mindless MIT-style licensing and politically naive BSD-"
+"style licensing.\n"
+msgstr "本プロジェクトは無思慮な MIT 系ライセンスおよび政治的に無邪気な BSD 系ライセンスを拒否します。\n"
+
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "法律で認められる範囲において、無保証です。\n"
+
+msgid ""
+"Usage: ecc2 <COMMAND> [OPTIONS] <FILE>...\n"
+"Sector-aligned byte-interleaved BCH forward error correction tool.\n"
+msgstr ""
+"使用法: ecc2 <コマンド> [オプション] <ファイル>...\n"
+"セクタ境界に整列したバイトインタリーブ BCH 前方誤り訂正ツール。\n"
+
+msgid "Commands:\n"
+msgstr "コマンド:\n"
+
+msgid "Create a <FILE>.ecc2 parity file\n"
+msgstr "<ファイル>.ecc2 パリティファイルを作成する\n"
+
+msgid "Verify file integrity against a .ecc2 file\n"
+msgstr ".ecc2 ファイルを使ってデータの整合性を検証する\n"
+
+msgid "Repair corrupted blocks using a .ecc2 file\n"
+msgstr ".ecc2 ファイルを使って破損ブロックを修復する\n"
+
+msgid "Display metadata from a .ecc2 file\n"
+msgstr ".ecc2 ファイルのメタデータを表示する\n"
+
+msgid "Create options:\n"
+msgstr "作成オプション:\n"
+
+msgid "Logical block size (multiple of 4096, k/m; default: 64k)\n"
+msgstr "論理ブロックサイズ（4096 の倍数、k/m 指定可、既定: 64k）\n"
+
+msgid "Correctable bits per logical block (default: 64)\n"
+msgstr "1 論理ブロックあたりの訂正可能ビット数（既定: 64）\n"
+
+msgid "Custom output .ecc2 path (default: <FILE>.ecc2)\n"
+msgstr "出力 .ecc2 パスを指定する（既定: <ファイル>.ecc2）\n"
+
+msgid "Repair options:\n"
+msgstr "修復オプション:\n"
+
+msgid "Repair file in place without creating a .bak backup\n"
+msgstr ".bak バックアップを作らずにその場で修復する\n"
+
+msgid "Overwrite an existing .bak backup file\n"
+msgstr "既存の .bak バックアップファイルを上書きする\n"
+
+msgid "Common options:\n"
+msgstr "共通オプション:\n"
+
+msgid "Worker threads (0 = auto-detect all CPU cores)\n"
+msgstr "ワーカースレッド数（0 = 全 CPU コアを自動検出）\n"
+
+msgid "Repeat for more verbose logging\n"
+msgstr "繰り返し指定するとより詳細なログを出力する\n"
+
+msgid "Suppress non-error output\n"
+msgstr "エラー以外の出力を抑制する\n"
+
+msgid "Display this help and exit\n"
+msgstr "このヘルプを表示して終了する\n"
+
+msgid "Output version information and exit\n"
+msgstr "バージョン情報を表示して終了する\n"
+
+msgid ""
+"Exit status:\n"
+"  0  Success / file intact / repair complete\n"
+"  1  Error (invalid arguments, I/O error, corrupt .ecc2, size mismatch)\n"
+"  2  Verify found corrupted blocks (all repairable)\n"
+"  3  Unrepairable corrupted blocks detected\n"
+msgstr ""
+"終了ステータス:\n"
+"  0  成功 / ファイル正常 / 修復完了\n"
+"  1  エラー（不正な引数、I/O エラー、.ecc2 破損、サイズ不一致）\n"
+"  2  検証で破損ブロックを検出（すべて修復可能）\n"
+"  3  修復不可能な破損ブロックを検出\n"
+
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "バグ報告先: <%s>\n"
+
+#, c-format
+msgid "%s: invalid block size: '%s'\n"
+msgstr "%s: 無効なブロックサイズです: '%s'\n"
+
+#, c-format
+msgid "%s: invalid bit count: '%s'\n"
+msgstr "%s: 無効なビット数です: '%s'\n"
+
+#, c-format
+msgid "%s: invalid thread count: '%s'\n"
+msgstr "%s: 無効なスレッド数です: '%s'\n"
+
+#, c-format
+msgid "%s: create expects exactly one input file\n"
+msgstr "%s: create には入力ファイルを 1 つだけ指定してください\n"
+
+#, c-format
+msgid ""
+"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
+"(%.3f%%)"
+msgstr ""
+"作成完了 %s: %llu ブロック%s（各 %s、%u ビット/ブロック）、入力 %s、パリティ %s (%.3f%%)"
+
+#, c-format
+msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s: verify には <FILE.ecc2> [対象ファイル] を指定してください\n"
+
+#, c-format
+msgid "OK: %s (%llu/%llu blocks intact)"
+msgstr "正常: %s（%llu/%llu ブロック正常）"
+
+#, c-format
+msgid ""
+"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
+"recoverable; run 'ecc2 repair')"
+msgstr ""
+"破損（修復可能）: %s — %llu/%llu ブロック破損（%llu データビット%sを復元可能。'ecc2 repair' を実行してください）"
+
+#, c-format
+msgid ""
+"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
+"%llu unrepairable)"
+msgstr ""
+"破損（修復不可）: %s — %llu/%llu ブロック破損（修復可能 %llu、修復不可 %llu）"
+
+#, c-format
+msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s: repair には <FILE.ecc2> [対象ファイル] を指定してください\n"
+
+#, c-format
+msgid "OK: %s is already intact (%llu/%llu blocks), no repair needed"
+msgstr "正常: %s はすでに完全です（%llu/%llu ブロック）。修復は不要です"
+
+#, c-format
+msgid "REPAIRED (in-place): %s — %llu block%s fixed (%llu data bit%s)"
+msgstr "修復完了（直接上書き）: %s — %llu ブロック%sを修復（%llu データビット%s）"
+
+#, c-format
+msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)"
+msgstr "修復完了: %s — %llu ブロック%sを修復（%llu データビット%s、バックアップ保存先: %s）"
+
+#, c-format
+msgid ""
+"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgstr "部分修復（直接上書き）: %s — %llu ブロック%s修復済み、%llu ブロック修復不可"
+
+#, c-format
+msgid "FAILED: %s — %llu block%s unrepairable (original file left untouched)"
+msgstr "失敗: %s — %llu ブロック%sが修復不可（元ファイルは変更していません）"
+
+#, c-format
+msgid "%s: info expects exactly one .ecc2 file\n"
+msgstr "%s: info には .ecc2 ファイルを 1 つだけ指定してください\n"
+
+#, c-format
+msgid "%s: unknown command '%s'\n"
+msgstr "%s: 不明なコマンド '%s'\n"

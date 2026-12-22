@@ -1,0 +1,10 @@
+# ECC2 sector-aligned BCH forward error correction sidecar — for file(1)
+
+0	string		ECC2\r\n\x1a\n		ECC2 BCH forward error correction data
+!:mime	application/x-ecc2
+!:ext	ecc2
+>8	uleshort	x			\b, version %u
+>16	ulelong		x			\b, block %u B
+>20	ulelong		x			\b, %u bits/block
+>32	ulequad		x			\b, target %llu B
+>40	ulequad		x			\b, %llu blocks

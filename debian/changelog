@@ -9,6 +9,10 @@ ecc2 (0.1.0) unstable; urgency=medium
     streaming create/verify/repair/info CLI
   * Add unit and end-to-end CLI tests, man page, bash completion, and
     English/Chinese README documentation
+  * Add file(1) magic definition (magic/ecc2) and FreeDesktop MIME type
+    (mime/ecc2.xml)
+  * Add gettext i18n translations (ar, de, es_MX, fr, it, ja, ko, zh_CN)
+    and clean gettext padding
 
  -- Lenik (谢继雷) <lenik@bodz.net>  Tue, 22 Dec 2026 19:24:20 +0800
 

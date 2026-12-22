@@ -1,0 +1,193 @@
+# Arabic translations for ecc2.
+# Copyright (C) 2026 Lenik <ecc2@bodz.net>
+# This file is distributed under the same license as the ecc2 package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ecc2 0.1.0\n"
+"Report-Msgid-Bugs-To: ecc2@bodz.net\n"
+"POT-Creation-Date: 2026-12-22 19:30+0800\n"
+"PO-Revision-Date: 2026-12-22 19:30+0800\n"
+"Last-Translator: Lenik <ecc2@bodz.net>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#, c-format
+msgid "Copyright (C) %d %s\n"
+msgstr "حقوق النشر (C) %d %s\n"
+
+msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+msgstr "الترخيص AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
+
+msgid "This is free software: you are free to change and redistribute it.\n"
+msgstr "هذا برنامج حر: لك الحرية في تعديله وإعادة توزيعه.\n"
+
+msgid "This project opposes AI exploitation and AI hegemony.\n"
+msgstr "يعارض هذا المشروع استغلال الذكاء الاصطناعي وهيمنته.\n"
+
+msgid ""
+"This project rejects mindless MIT-style licensing and politically naive BSD-"
+"style licensing.\n"
+msgstr "يرفض هذا المشروع تراخيص MIT المتهورة وتراخيص BSD الساذجة سياسياً.\n"
+
+msgid "There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr "لا يوجد أي ضمان، إلى الحد الذي يسمح به القانون.\n"
+
+msgid ""
+"Usage: ecc2 <COMMAND> [OPTIONS] <FILE>...\n"
+"Sector-aligned byte-interleaved BCH forward error correction tool.\n"
+msgstr ""
+"الاستخدام: ecc2 <الأمر> [الخيارات] <ملف>...\n"
+"أداة تصحيح أخطاء أمامي BCH متداخلة البايتات ومحاذاة للقطاعات.\n"
+
+msgid "Commands:\n"
+msgstr "الأوامر:\n"
+
+msgid "Create a <FILE>.ecc2 parity file\n"
+msgstr "إنشاء ملف تكافؤ <ملف>.ecc2\n"
+
+msgid "Verify file integrity against a .ecc2 file\n"
+msgstr "التحقق من سلامة الملف باستخدام ملف .ecc2\n"
+
+msgid "Repair corrupted blocks using a .ecc2 file\n"
+msgstr "إصلاح الكتل التالفة باستخدام ملف .ecc2\n"
+
+msgid "Display metadata from a .ecc2 file\n"
+msgstr "عرض البيانات الوصفية لملف .ecc2\n"
+
+msgid "Create options:\n"
+msgstr "خيارات الإنشاء:\n"
+
+msgid "Logical block size (multiple of 4096, k/m; default: 64k)\n"
+msgstr "حجم الكتلة المنطقية (مضاعف 4096، يدعم k/m؛ الافتراضي: 64k)\n"
+
+msgid "Correctable bits per logical block (default: 64)\n"
+msgstr "عدد البتات القابلة للتصحيح لكل كتلة منطقية (الافتراضي: 64)\n"
+
+msgid "Custom output .ecc2 path (default: <FILE>.ecc2)\n"
+msgstr "مسار إخراج مخصص لملف .ecc2 (الافتراضي: <ملف>.ecc2)\n"
+
+msgid "Repair options:\n"
+msgstr "خيارات الإصلاح:\n"
+
+msgid "Repair file in place without creating a .bak backup\n"
+msgstr "إصلاح الملف في مكانه دون إنشاء نسخة احتياطية .bak\n"
+
+msgid "Overwrite an existing .bak backup file\n"
+msgstr "استبدال ملف النسخة الاحتياطية .bak الموجود\n"
+
+msgid "Common options:\n"
+msgstr "خيارات عامة:\n"
+
+msgid "Worker threads (0 = auto-detect all CPU cores)\n"
+msgstr "عدد خيوط المعالجة (0 = اكتشاف جميع أنوية المعالج تلقائياً)\n"
+
+msgid "Repeat for more verbose logging\n"
+msgstr "كرر للحصول على سجل أكثر تفصيلاً\n"
+
+msgid "Suppress non-error output\n"
+msgstr "إخفاء المخرجات غير المتعلقة بالأخطاء\n"
+
+msgid "Display this help and exit\n"
+msgstr "عرض هذه المساعدة والخروج\n"
+
+msgid "Output version information and exit\n"
+msgstr "عرض معلومات الإصدار والخروج\n"
+
+msgid ""
+"Exit status:\n"
+"  0  Success / file intact / repair complete\n"
+"  1  Error (invalid arguments, I/O error, corrupt .ecc2, size mismatch)\n"
+"  2  Verify found corrupted blocks (all repairable)\n"
+"  3  Unrepairable corrupted blocks detected\n"
+msgstr ""
+"حالة الخروج:\n"
+"  0  نجاح / الملف سليم / اكتمل الإصلاح\n"
+"  1  خطأ (معاملات غير صالحة، خطأ إدخال/إخراج، ملف .ecc2 تالف، اختلاف الحجم)\n"
+"  2  وجد التحقق كتلاً تالفة (جميعها قابلة للإصلاح)\n"
+"  3  تم اكتشاف كتل تالفة غير قابلة للإصلاح\n"
+
+#, c-format
+msgid "Report bugs to: <%s>\n"
+msgstr "الإبلاغ عن الأخطاء إلى: <%s>\n"
+
+#, c-format
+msgid "%s: invalid block size: '%s'\n"
+msgstr "%s: حجم كتلة غير صالح: '%s'\n"
+
+#, c-format
+msgid "%s: invalid bit count: '%s'\n"
+msgstr "%s: عدد بتات غير صالح: '%s'\n"
+
+#, c-format
+msgid "%s: invalid thread count: '%s'\n"
+msgstr "%s: عدد خيوط غير صالح: '%s'\n"
+
+#, c-format
+msgid "%s: create expects exactly one input file\n"
+msgstr "%s: يتوقع الأمر create ملف إدخال واحداً فقط\n"
+
+#, c-format
+msgid ""
+"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
+"(%.3f%%)"
+msgstr ""
+"تم إنشاء %s: %llu كتلة%s (%s لكل كتلة، %u بت/كتلة)، الإدخال %s، التكافؤ %s (%.3f%%)"
+
+#, c-format
+msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s: يتوقع الأمر verify <ملف.ecc2> [الملف_الهدف]\n"
+
+#, c-format
+msgid "OK: %s (%llu/%llu blocks intact)"
+msgstr "سليم: %s (%llu/%llu كتلة سليمة)"
+
+#, c-format
+msgid ""
+"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
+"recoverable; run 'ecc2 repair')"
+msgstr ""
+"تالف (قابل للإصلاح): %s — %llu/%llu كتلة متضررة (%llu بت%s بيانات قابل للاسترداد؛ نفّذ 'ecc2 repair')"
+
+#, c-format
+msgid ""
+"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
+"%llu unrepairable)"
+msgstr ""
+"تالف (غير قابل للإصلاح): %s — %llu/%llu كتلة متضررة (%llu قابلة للإصلاح، %llu غير قابلة للإصلاح)"
+
+#, c-format
+msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
+msgstr "%s: يتوقع الأمر repair <ملف.ecc2> [الملف_الهدف]\n"
+
+#, c-format
+msgid "OK: %s is already intact (%llu/%llu blocks), no repair needed"
+msgstr "سليم: %s سليم بالفعل (%llu/%llu كتلة)، لا حاجة للإصلاح"
+
+#, c-format
+msgid "REPAIRED (in-place): %s — %llu block%s fixed (%llu data bit%s)"
+msgstr "تم الإصلاح (في المكان): %s — تم إصلاح %llu كتلة%s (%llu بت%s بيانات)"
+
+#, c-format
+msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)"
+msgstr "تم الإصلاح: %s — تم إصلاح %llu كتلة%s (%llu بت%s بيانات؛ تم حفظ النسخة الاحتياطية في %s)"
+
+#, c-format
+msgid ""
+"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgstr "إصلاح جزئي (في المكان): %s — تم إصلاح %llu كتلة%s، %llu غير قابلة للإصلاح"
+
+#, c-format
+msgid "FAILED: %s — %llu block%s unrepairable (original file left untouched)"
+msgstr "فشل: %s — %llu كتلة%s غير قابلة للإصلاح (لم يُعدّل الملف الأصلي)"
+
+#, c-format
+msgid "%s: info expects exactly one .ecc2 file\n"
+msgstr "%s: يتوقع الأمر info ملف .ecc2 واحداً فقط\n"
+
+#, c-format
+msgid "%s: unknown command '%s'\n"
+msgstr "%s: أمر غير معروف '%s'\n"
