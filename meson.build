@@ -52,7 +52,12 @@ configure_file(
 )
 
 bas_c_dep = dependency('bas-c', required: true)
-bas_args = ['-DLOGGER_NAME=' + meson.project_name(), '-DTEXT_DOMAIN=' + meson.project_name()]
+threads_dep = dependency('threads', required: true)
+bas_args = [
+    '-DLOGGER_NAME=' + meson.project_name(),
+    '-DTEXT_DOMAIN=' + meson.project_name(),
+    '-D_FILE_OFFSET_BITS=64',
+]
 
 inc = include_directories('src', '.')
 
@@ -62,15 +67,19 @@ app_sources = [
 
 common_sources = [
     'src/commons.c',
+    'src/xxh3.c',
+    'src/bch.c',
+    'src/format.c',
+    'src/engine.c',
 ]
 
 foreach source : app_sources
     name = fs.stem(source.split('/')[-1])
-    executable(
+    ecc2_exe = executable(
         name,
         [source] + common_sources,
         include_directories: inc,
-        dependencies: [bas_c_dep],
+        dependencies: [bas_c_dep, threads_dep],
         c_args: bas_args,
         install: true,
         install_dir: bindir,

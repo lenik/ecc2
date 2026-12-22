@@ -32,11 +32,11 @@ $(MANIFEST):
 		'name: $(NAME)' \
 		'version: $(VERSION)' \
 		'origin: devel/$(NAME)' \
-		'comment: Meson-based CLI' \
+		'comment: Sector-aligned byte-interleaved BCH forward error correction tool' \
 		'www: https://github.com/lenik/ecc2' \
 		'maintainer: ecc2@bodz.net' \
 		'prefix: /usr/local' \
-		'desc: Meson-based CLI package' \
+		'desc: Sector-aligned byte-interleaved BCH forward error correction CLI' \
 		> "$(MANIFEST)"
 
 $(ARTIFACT): stage $(MANIFEST)

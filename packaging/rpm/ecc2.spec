@@ -7,7 +7,7 @@
 Name:           ecc2
 Version:        %{version}
 Release:        1%{?dist}
-Summary:        Simple C CLI project template with example app
+Summary:        Sector-aligned byte-interleaved BCH forward error correction tool
 
 License:        AGPL-3.0-or-later
 URL:            https://github.com/lenik/ecc2
@@ -20,9 +20,11 @@ BuildRequires:  pkgconf
 BuildRequires:  asciidoctor
 
 %description
-ecc2 is a Meson-based template for small C command-line utilities
-(no shared/static library packaging). It ships the ecc2 example
-application, AsciiDoc man pages, bash completion, and Debian packaging.
+ecc2 generates, verifies, and repairs single-file BCH forward error
+correction sidecars (<file>.ecc2) aligned to 4 KiB physical sectors.
+Using GF(2^16) byte-interleaved BCH codes, XXH3-64 block fingerprints,
+word-parallel lookup tables, and multi-core scheduling, it protects disk
+images and SD card cold backups against bit-rot and localized burst errors.
 
 %prep
 %setup -q -n %{name}-%{srcversion}

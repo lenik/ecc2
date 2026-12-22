@@ -1,3 +1,17 @@
+ecc2 (0.1.0) unstable; urgency=medium
+
+  * Implement sector-aligned byte-interleaved BCH forward error
+    correction over GF(2^16) with 4 KiB atomic sub-blocks and 32-bit/64-
+    bit slicing lookup tables
+  * Add self-contained XXH3-64 block fingerprinting for fast integrity
+    scanning and miscorrection detection
+  * Add single-file .ecc2 binary sidecar format and multi-threaded
+    streaming create/verify/repair/info CLI
+  * Add unit and end-to-end CLI tests, man page, bash completion, and
+    English/Chinese README documentation
+
+ -- Lenik (谢继雷) <lenik@bodz.net>  Tue, 22 Dec 2026 19:24:20 +0800
+
 ecc2 (0.0.1) unstable; urgency=medium
 
   * Initial release

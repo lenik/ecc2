@@ -3,8 +3,8 @@
 pkgname=ecc2
 pkgver=0.0.0
 pkgrel=1
-pkgdesc="Meson-based CLI template"
-arch=('any')
+pkgdesc="Sector-aligned byte-interleaved BCH forward error correction tool"
+arch=('x86_64' 'aarch64')
 url="https://github.com/lenik/ecc2"
 license=('AGPL-3.0-or-later')
 depends=('bash')
