@@ -1,0 +1,30 @@
+#!/bin/sh
+set -e
+
+MAGIC_MARK_BEGIN="# >>> ecc2 magic (managed by ecc2 package)"
+MAGIC_MARK_END="# <<< ecc2 magic"
+ETC_MAGIC=/etc/magic
+
+remove_file_magic() {
+    if [ ! -f "$ETC_MAGIC" ]; then
+        return 0
+    fi
+    if ! grep -qF "$MAGIC_MARK_BEGIN" "$ETC_MAGIC" 2>/dev/null; then
+        return 0
+    fi
+    tmp=$(mktemp)
+    awk -v b="$MAGIC_MARK_BEGIN" -v e="$MAGIC_MARK_END" '
+        $0 == b { skip=1; next }
+        $0 == e { skip=0; next }
+        !skip { print }
+    ' "$ETC_MAGIC" >"$tmp"
+    mv "$tmp" "$ETC_MAGIC"
+}
+
+if [ "$1" = "remove" ]; then
+    remove_file_magic || true
+fi
+
+#DEBHELPER#
+
+exit 0

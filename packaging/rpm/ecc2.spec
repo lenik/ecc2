@@ -53,6 +53,51 @@ meson install -C build --destdir=%{buildroot}
 %{_mandir}/man1/ecc2.1*
 %{_datadir}/doc/%{name}/
 
+%post
+MAGIC_MARK_BEGIN="# >>> ecc2 magic (managed by ecc2 package)"
+MAGIC_MARK_END="# <<< ecc2 magic"
+ETC_MAGIC=/etc/magic
+PKG_MAGIC=%{_datadir}/file/magic/ecc2
+if [ -f "$PKG_MAGIC" ]; then
+    if [ ! -e "$ETC_MAGIC" ]; then
+        printf '# Magic local data for file(1) command.\n' >"$ETC_MAGIC"
+    fi
+    if grep -qF "$MAGIC_MARK_BEGIN" "$ETC_MAGIC" 2>/dev/null; then
+        tmp=$(mktemp)
+        awk -v b="$MAGIC_MARK_BEGIN" -v e="$MAGIC_MARK_END" '
+            $0 == b { skip=1; next }
+            $0 == e { skip=0; next }
+            !skip { print }
+        ' "$ETC_MAGIC" >"$tmp"
+        {
+            cat "$tmp"
+            printf '\n%s\n' "$MAGIC_MARK_BEGIN"
+            cat "$PKG_MAGIC"
+            printf '%s\n' "$MAGIC_MARK_END"
+        } >"$ETC_MAGIC"
+        rm -f "$tmp"
+    else
+        printf '\n%s\n' "$MAGIC_MARK_BEGIN" >>"$ETC_MAGIC"
+        cat "$PKG_MAGIC" >>"$ETC_MAGIC"
+        printf '%s\n' "$MAGIC_MARK_END" >>"$ETC_MAGIC"
+    fi
+fi
+
+%preun
+if [ "$1" -eq 0 ] && [ -f /etc/magic ]; then
+    MAGIC_MARK_BEGIN="# >>> ecc2 magic (managed by ecc2 package)"
+    MAGIC_MARK_END="# <<< ecc2 magic"
+    if grep -qF "$MAGIC_MARK_BEGIN" /etc/magic 2>/dev/null; then
+        tmp=$(mktemp)
+        awk -v b="$MAGIC_MARK_BEGIN" -v e="$MAGIC_MARK_END" '
+            $0 == b { skip=1; next }
+            $0 == e { skip=0; next }
+            !skip { print }
+        ' /etc/magic >"$tmp"
+        mv "$tmp" /etc/magic
+    fi
+fi
+
 %changelog
 * Thu Aug 20 2026 Lenik <ecc2@bodz.net>
 - Align spec with debian/control (Meson, AGPL-3.0-or-later).

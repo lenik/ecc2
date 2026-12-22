@@ -1,0 +1,46 @@
+#!/bin/sh
+set -e
+
+MAGIC_MARK_BEGIN="# >>> ecc2 magic (managed by ecc2 package)"
+MAGIC_MARK_END="# <<< ecc2 magic"
+ETC_MAGIC=/etc/magic
+PKG_MAGIC=/usr/share/file/magic/ecc2
+
+install_file_magic() {
+    if [ ! -f "$PKG_MAGIC" ]; then
+        return 0
+    fi
+    if [ ! -e "$ETC_MAGIC" ]; then
+        printf '%s\n' \
+            '# Magic local data for file(1) command.' \
+            '# Insert here your local magic data. Format is described in magic(5).' \
+            '' >"$ETC_MAGIC"
+    fi
+    if grep -qF "$MAGIC_MARK_BEGIN" "$ETC_MAGIC" 2>/dev/null; then
+        tmp=$(mktemp)
+        awk -v b="$MAGIC_MARK_BEGIN" -v e="$MAGIC_MARK_END" '
+            $0 == b { skip=1; next }
+            $0 == e { skip=0; next }
+            !skip { print }
+        ' "$ETC_MAGIC" >"$tmp"
+        {
+            cat "$tmp"
+            printf '\n%s\n' "$MAGIC_MARK_BEGIN"
+            cat "$PKG_MAGIC"
+            printf '%s\n' "$MAGIC_MARK_END"
+        } >"$ETC_MAGIC"
+        rm -f "$tmp"
+    else
+        printf '\n%s\n' "$MAGIC_MARK_BEGIN" >>"$ETC_MAGIC"
+        cat "$PKG_MAGIC" >>"$ETC_MAGIC"
+        printf '%s\n' "$MAGIC_MARK_END" >>"$ETC_MAGIC"
+    fi
+}
+
+if [ "$1" = "configure" ]; then
+    install_file_magic || true
+fi
+
+#DEBHELPER#
+
+exit 0

@@ -1,3 +1,11 @@
+ecc2 (0.1.1) unstable; urgency=medium
+
+  * Register /usr/share/file/magic/ecc2 in /etc/magic via Debian
+    postinst/prerm and RPM %post/%preun so file(1) recognizes .ecc2
+    files automatically
+
+ -- Lenik (谢继雷) <lenik@bodz.net>  Tue, 22 Dec 2026 19:49:55 +0800
+
 ecc2 (0.1.0) unstable; urgency=medium
 
   * Implement sector-aligned byte-interleaved BCH forward error
