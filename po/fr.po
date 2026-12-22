@@ -17,7 +17,7 @@ msgstr ""
 
 #, c-format
 msgid "Copyright (C) %d %s\n"
-msgstr "Copyright (C) %d %s\n"
+msgstr "Droits d'auteur (C) %d %s\n"
 
 msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
 msgstr "Licence AGPL-3.0-or-later : <https://www.gnu.org/licenses/agpl-3.0.html>\n"
@@ -28,12 +28,8 @@ msgstr "Ceci est un logiciel libre : vous êtes libre de le modifier et de le re
 msgid "This project opposes AI exploitation and AI hegemony.\n"
 msgstr "Ce projet s'oppose à l'exploitation par l'IA et à l'hégémonie de l'IA.\n"
 
-msgid ""
-"This project rejects mindless MIT-style licensing and politically naive BSD-"
-"style licensing.\n"
-msgstr ""
-"Ce projet rejette les licences de style MIT irréfléchies et les licences de "
-"style BSD politiquement naïves.\n"
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
+msgstr "Ce projet rejette les licences de style MIT irréfléchies et les licences de style BSD politiquement naïves.\n"
 
 msgid "There is NO WARRANTY, to the extent permitted by law.\n"
 msgstr "Il n'y a AUCUNE GARANTIE, dans les limites autorisées par la loi.\n"
@@ -133,11 +129,8 @@ msgid "%s: create expects exactly one input file\n"
 msgstr "%s : create attend exactement un fichier d'entrée\n"
 
 #, c-format
-msgid ""
-"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
-"(%.3f%%)"
-msgstr ""
-"Créé %s : %llu bloc%s (%s chacun, %u bits/bloc), entrée %s, parité %s (%.3f%%)"
+msgid "Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s (%.3f%%)"
+msgstr "Créé %s : %llu bloc%s (%s chacun, %u bits/bloc), entrée %s, parité %s (%.3f%%)"
 
 #, c-format
 msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -148,20 +141,12 @@ msgid "OK: %s (%llu/%llu blocks intact)"
 msgstr "OK : %s (%llu/%llu blocs intacts)"
 
 #, c-format
-msgid ""
-"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
-"recoverable; run 'ecc2 repair')"
-msgstr ""
-"CORROMPU (réparable) : %s — %llu/%llu blocs endommagés (%llu bit%s de données "
-"récupérable(s) ; lancez 'ecc2 repair')"
+msgid "CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s recoverable; run 'ecc2 repair')"
+msgstr "CORROMPU (réparable) : %s — %llu/%llu blocs endommagés (%llu bit%s de données récupérable(s) ; lancez 'ecc2 repair')"
 
 #, c-format
-msgid ""
-"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
-"%llu unrepairable)"
-msgstr ""
-"CORROMPU (IRRÉPARABLE) : %s — %llu/%llu blocs endommagés (%llu réparables, "
-"%llu irréparables)"
+msgid "CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, %llu unrepairable)"
+msgstr "CORROMPU (IRRÉPARABLE) : %s — %llu/%llu blocs endommagés (%llu réparables, %llu irréparables)"
 
 #, c-format
 msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -177,14 +162,11 @@ msgstr "RÉPARÉ (sur place) : %s — %llu bloc%s corrigé(s) (%llu bit%s de don
 
 #, c-format
 msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)"
-msgstr ""
-"RÉPARÉ : %s — %llu bloc%s corrigé(s) (%llu bit%s de données ; sauvegarde dans %s)"
+msgstr "RÉPARÉ : %s — %llu bloc%s corrigé(s) (%llu bit%s de données ; sauvegarde dans %s)"
 
 #, c-format
-msgid ""
-"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
-msgstr ""
-"RÉPARATION PARTIELLE (sur place) : %s — %llu bloc%s réparé(s), %llu irréparables"
+msgid "PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgstr "RÉPARATION PARTIELLE (sur place) : %s — %llu bloc%s réparé(s), %llu irréparables"
 
 #, c-format
 msgid "FAILED: %s — %llu block%s unrepairable (original file left untouched)"

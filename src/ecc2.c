@@ -9,13 +9,9 @@
 
 #include "bch.h"
 #include "commons.h"
-#include "config.h"
+#include "compat.h"
 #include "engine.h"
 #include "format.h"
-
-#include <bas/locale/i18n.h>
-#include <bas/log/deflog.h>
-#include <bas/proc/env.h>
 
 #include <getopt.h>
 #include <stdbool.h>
@@ -23,7 +19,12 @@
 #include <stdlib.h>
 #include <string.h>
 
+#ifdef HAVE_BAS_C
+#include <bas/log/deflog.h>
 define_logger();
+#else
+int ecc2_log_level = 0;
+#endif
 
 enum { OPT_VERSION = 256 };
 
@@ -546,7 +547,11 @@ static int cmd_info(const char *exe, int argc, char **argv, int quiet) {
 }
 
 int main(int argc, char **argv) {
+#ifdef HAVE_BAS_C
     const char *exe = self_exe();
+#else
+    const char *exe = (argc > 0 && argv[0]) ? ecc2_basename_ptr(argv[0]) : "ecc2";
+#endif
     init_i18n(LOCALEDIR);
 
     int quiet = 0;

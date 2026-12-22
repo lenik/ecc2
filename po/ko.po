@@ -28,9 +28,7 @@ msgstr "이 프로그램은 자유 소프트웨어입니다. 자유롭게 수정
 msgid "This project opposes AI exploitation and AI hegemony.\n"
 msgstr "이 프로젝트는 AI 착취와 AI 패권에 반대합니다.\n"
 
-msgid ""
-"This project rejects mindless MIT-style licensing and politically naive BSD-"
-"style licensing.\n"
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
 msgstr "이 프로젝트는 무분별한 MIT 계열 라이선스와 정치적으로 순진한 BSD 계열 라이선스를 거부합니다.\n"
 
 msgid "There is NO WARRANTY, to the extent permitted by law.\n"
@@ -131,11 +129,8 @@ msgid "%s: create expects exactly one input file\n"
 msgstr "%s: create에는 정확히 하나의 입력 파일이 필요합니다\n"
 
 #, c-format
-msgid ""
-"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
-"(%.3f%%)"
-msgstr ""
-"생성 완료 %s: %llu개 블록%s(각 %s, 블록당 %u비트), 입력 %s, 패리티 %s (%.3f%%)"
+msgid "Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s (%.3f%%)"
+msgstr "생성 완료 %s: %llu개 블록%s(각 %s, 블록당 %u비트), 입력 %s, 패리티 %s (%.3f%%)"
 
 #, c-format
 msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -146,18 +141,12 @@ msgid "OK: %s (%llu/%llu blocks intact)"
 msgstr "정상: %s (%llu/%llu개 블록 정상)"
 
 #, c-format
-msgid ""
-"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
-"recoverable; run 'ecc2 repair')"
-msgstr ""
-"손상됨(복구 가능): %s — %llu/%llu개 블록 손상(%llu 데이터 비트%s 복구 가능; 'ecc2 repair' 실행)"
+msgid "CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s recoverable; run 'ecc2 repair')"
+msgstr "손상됨(복구 가능): %s — %llu/%llu개 블록 손상(%llu 데이터 비트%s 복구 가능; 'ecc2 repair' 실행)"
 
 #, c-format
-msgid ""
-"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
-"%llu unrepairable)"
-msgstr ""
-"손상됨(복구 불가): %s — %llu/%llu개 블록 손상(복구 가능 %llu, 복구 불가 %llu)"
+msgid "CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, %llu unrepairable)"
+msgstr "손상됨(복구 불가): %s — %llu/%llu개 블록 손상(복구 가능 %llu, 복구 불가 %llu)"
 
 #, c-format
 msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -176,8 +165,7 @@ msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)
 msgstr "복구 완료: %s — %llu개 블록%s 복구(%llu 데이터 비트%s; 백업 저장: %s)"
 
 #, c-format
-msgid ""
-"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgid "PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
 msgstr "부분 복구(제자리): %s — %llu개 블록%s 복구됨, %llu개 복구 불가"
 
 #, c-format

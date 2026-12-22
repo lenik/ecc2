@@ -47,8 +47,8 @@ meson install -C build --destdir=%{buildroot}
 %files
 %{_bindir}/ecc2
 %{_datadir}/bash-completion/completions/ecc2
-%{_datadir}/file/magic/ecc2
-%{_datadir}/mime/packages/ecc2.xml
+%{_datadir}/file/*
+%{_datadir}/mime/*
 %{_datadir}/locale/*/LC_MESSAGES/ecc2.mo
 %{_mandir}/man1/ecc2.1*
 %{_datadir}/doc/%{name}/

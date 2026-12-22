@@ -17,7 +17,7 @@ msgstr ""
 
 #, c-format
 msgid "Copyright (C) %d %s\n"
-msgstr "Copyright (C) %d %s\n"
+msgstr "著作権 (C) %d %s\n"
 
 msgid "License AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
 msgstr "ライセンス AGPL-3.0-or-later: <https://www.gnu.org/licenses/agpl-3.0.html>\n"
@@ -28,9 +28,7 @@ msgstr "これはフリーソフトウェアです。自由に変更および再
 msgid "This project opposes AI exploitation and AI hegemony.\n"
 msgstr "本プロジェクトは AI による搾取と AI 覇権に反対します。\n"
 
-msgid ""
-"This project rejects mindless MIT-style licensing and politically naive BSD-"
-"style licensing.\n"
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
 msgstr "本プロジェクトは無思慮な MIT 系ライセンスおよび政治的に無邪気な BSD 系ライセンスを拒否します。\n"
 
 msgid "There is NO WARRANTY, to the extent permitted by law.\n"
@@ -131,11 +129,8 @@ msgid "%s: create expects exactly one input file\n"
 msgstr "%s: create には入力ファイルを 1 つだけ指定してください\n"
 
 #, c-format
-msgid ""
-"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
-"(%.3f%%)"
-msgstr ""
-"作成完了 %s: %llu ブロック%s（各 %s、%u ビット/ブロック）、入力 %s、パリティ %s (%.3f%%)"
+msgid "Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s (%.3f%%)"
+msgstr "作成完了 %s: %llu ブロック%s（各 %s、%u ビット/ブロック）、入力 %s、パリティ %s (%.3f%%)"
 
 #, c-format
 msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -146,18 +141,12 @@ msgid "OK: %s (%llu/%llu blocks intact)"
 msgstr "正常: %s（%llu/%llu ブロック正常）"
 
 #, c-format
-msgid ""
-"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
-"recoverable; run 'ecc2 repair')"
-msgstr ""
-"破損（修復可能）: %s — %llu/%llu ブロック破損（%llu データビット%sを復元可能。'ecc2 repair' を実行してください）"
+msgid "CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s recoverable; run 'ecc2 repair')"
+msgstr "破損（修復可能）: %s — %llu/%llu ブロック破損（%llu データビット%sを復元可能。'ecc2 repair' を実行してください）"
 
 #, c-format
-msgid ""
-"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
-"%llu unrepairable)"
-msgstr ""
-"破損（修復不可）: %s — %llu/%llu ブロック破損（修復可能 %llu、修復不可 %llu）"
+msgid "CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, %llu unrepairable)"
+msgstr "破損（修復不可）: %s — %llu/%llu ブロック破損（修復可能 %llu、修復不可 %llu）"
 
 #, c-format
 msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -176,8 +165,7 @@ msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)
 msgstr "修復完了: %s — %llu ブロック%sを修復（%llu データビット%s、バックアップ保存先: %s）"
 
 #, c-format
-msgid ""
-"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgid "PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
 msgstr "部分修復（直接上書き）: %s — %llu ブロック%s修復済み、%llu ブロック修復不可"
 
 #, c-format

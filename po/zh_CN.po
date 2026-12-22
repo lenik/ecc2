@@ -28,9 +28,7 @@ msgstr "本程序为自由软件：您可以自由修改和重新分发它。\n"
 msgid "This project opposes AI exploitation and AI hegemony.\n"
 msgstr "本项目反对 AI 剥削与 AI 霸权。\n"
 
-msgid ""
-"This project rejects mindless MIT-style licensing and politically naive BSD-"
-"style licensing.\n"
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
 msgstr "本项目拒绝盲目的 MIT 式许可与政治上幼稚的 BSD 式许可。\n"
 
 msgid "There is NO WARRANTY, to the extent permitted by law.\n"
@@ -131,9 +129,7 @@ msgid "%s: create expects exactly one input file\n"
 msgstr "%s：create 命令仅接受一个输入文件\n"
 
 #, c-format
-msgid ""
-"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
-"(%.3f%%)"
+msgid "Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s (%.3f%%)"
 msgstr "已创建 %s：%llu 个块%s（每块 %s，可纠 %u 位），输入 %s，校验 %s（%.3f%%）"
 
 #, c-format
@@ -145,15 +141,11 @@ msgid "OK: %s (%llu/%llu blocks intact)"
 msgstr "完好：%s（%llu/%llu 个块全部完好）"
 
 #, c-format
-msgid ""
-"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
-"recoverable; run 'ecc2 repair')"
+msgid "CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s recoverable; run 'ecc2 repair')"
 msgstr "已损坏（可修复）：%s — %llu/%llu 个块受损（可恢复 %llu 个数据位%s；请运行 'ecc2 repair'）"
 
 #, c-format
-msgid ""
-"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
-"%llu unrepairable)"
+msgid "CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, %llu unrepairable)"
 msgstr "已损坏（不可修复）：%s — %llu/%llu 个块受损（%llu 个可修复，%llu 个不可修复）"
 
 #, c-format
@@ -173,8 +165,7 @@ msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)
 msgstr "已修复：%s — 已修复 %llu 个块%s（共 %llu 个数据位%s；受损原文件已备份至 %s）"
 
 #, c-format
-msgid ""
-"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgid "PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
 msgstr "部分原地修复：%s — 已修复 %llu 个块%s，%llu 个块不可修复"
 
 #, c-format

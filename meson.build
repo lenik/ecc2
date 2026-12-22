@@ -46,13 +46,15 @@ config_h.set_quoted('PROJECT_EMAIL', project_email)
 config_h.set('PROJECT_YEAR', project_year)
 config_h.set_quoted('LOCALEDIR', localedir)
 
+bas_c_dep = dependency('bas-c', required: host_machine.system() != 'windows')
+threads_dep = dependency('threads', required: true)
+config_h.set('HAVE_BAS_C', bas_c_dep.found())
+
 configure_file(
     output: 'config.h',
     configuration: config_h,
 )
 
-bas_c_dep = dependency('bas-c', required: true)
-threads_dep = dependency('threads', required: true)
 bas_args = [
     '-DLOGGER_NAME=' + meson.project_name(),
     '-DTEXT_DOMAIN=' + meson.project_name(),
@@ -140,6 +142,16 @@ custom_target(
 )
 
 subdir('tests')
+
+run_target(
+    'posync',
+    command: [
+        find_program('zfr'),
+        'translate',
+        '--sync',
+        '-C', meson.project_source_root(),
+    ],
+)
 
 run_target(
     'look',

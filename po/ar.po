@@ -28,9 +28,7 @@ msgstr "هذا برنامج حر: لك الحرية في تعديله وإعاد
 msgid "This project opposes AI exploitation and AI hegemony.\n"
 msgstr "يعارض هذا المشروع استغلال الذكاء الاصطناعي وهيمنته.\n"
 
-msgid ""
-"This project rejects mindless MIT-style licensing and politically naive BSD-"
-"style licensing.\n"
+msgid "This project rejects mindless MIT-style licensing and politically naive BSD-style licensing.\n"
 msgstr "يرفض هذا المشروع تراخيص MIT المتهورة وتراخيص BSD الساذجة سياسياً.\n"
 
 msgid "There is NO WARRANTY, to the extent permitted by law.\n"
@@ -131,11 +129,8 @@ msgid "%s: create expects exactly one input file\n"
 msgstr "%s: يتوقع الأمر create ملف إدخال واحداً فقط\n"
 
 #, c-format
-msgid ""
-"Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s "
-"(%.3f%%)"
-msgstr ""
-"تم إنشاء %s: %llu كتلة%s (%s لكل كتلة، %u بت/كتلة)، الإدخال %s، التكافؤ %s (%.3f%%)"
+msgid "Created %s: %llu block%s (%s each, %u bits/block), input %s, parity %s (%.3f%%)"
+msgstr "تم إنشاء %s: %llu كتلة%s (%s لكل كتلة، %u بت/كتلة)، الإدخال %s، التكافؤ %s (%.3f%%)"
 
 #, c-format
 msgid "%s: verify expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -146,18 +141,12 @@ msgid "OK: %s (%llu/%llu blocks intact)"
 msgstr "سليم: %s (%llu/%llu كتلة سليمة)"
 
 #, c-format
-msgid ""
-"CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s "
-"recoverable; run 'ecc2 repair')"
-msgstr ""
-"تالف (قابل للإصلاح): %s — %llu/%llu كتلة متضررة (%llu بت%s بيانات قابل للاسترداد؛ نفّذ 'ecc2 repair')"
+msgid "CORRUPTED (repairable): %s — %llu/%llu blocks damaged (%llu data bit%s recoverable; run 'ecc2 repair')"
+msgstr "تالف (قابل للإصلاح): %s — %llu/%llu كتلة متضررة (%llu بت%s بيانات قابل للاسترداد؛ نفّذ 'ecc2 repair')"
 
 #, c-format
-msgid ""
-"CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, "
-"%llu unrepairable)"
-msgstr ""
-"تالف (غير قابل للإصلاح): %s — %llu/%llu كتلة متضررة (%llu قابلة للإصلاح، %llu غير قابلة للإصلاح)"
+msgid "CORRUPTED (UNREPAIRABLE): %s — %llu/%llu blocks damaged (%llu repairable, %llu unrepairable)"
+msgstr "تالف (غير قابل للإصلاح): %s — %llu/%llu كتلة متضررة (%llu قابلة للإصلاح، %llu غير قابلة للإصلاح)"
 
 #, c-format
 msgid "%s: repair expects <FILE.ecc2> [TARGET_FILE]\n"
@@ -176,8 +165,7 @@ msgid "REPAIRED: %s — %llu block%s fixed (%llu data bit%s; backup saved to %s)
 msgstr "تم الإصلاح: %s — تم إصلاح %llu كتلة%s (%llu بت%s بيانات؛ تم حفظ النسخة الاحتياطية في %s)"
 
 #, c-format
-msgid ""
-"PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
+msgid "PARTIAL REPAIR (in-place): %s — %llu block%s repaired, %llu unrepairable"
 msgstr "إصلاح جزئي (في المكان): %s — تم إصلاح %llu كتلة%s، %llu غير قابلة للإصلاح"
 
 #, c-format

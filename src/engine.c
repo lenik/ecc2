@@ -10,9 +10,8 @@
 #include "engine.h"
 #include "bch.h"
 #include "commons.h"
+#include "compat.h"
 #include "xxh3.h"
-
-#include <bas/log/uselog.h>
 
 #include <errno.h>
 #include <pthread.h>
